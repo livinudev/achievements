@@ -1,4 +1,4 @@
-# GitHub Achievements Guide
+# GitHub Achievements Guid
 
 A guide to unlocking GitHub profile achievements, including requirements, instructions, tiers, and special badges.
 
