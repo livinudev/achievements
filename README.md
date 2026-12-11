@@ -224,10 +224,6 @@ Some private activity may count, depending on the achievement and GitHub's visib
 
 Yes. GitHub automatically awards achievements when qualifying activity is detected.
 
-**Can GitHub Support manually give me an achievement?**
-
-No. GitHub does not manually grant or adjust achievements.
-
 **How can I view my achievements?**
 
 Visit:
