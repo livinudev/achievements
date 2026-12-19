@@ -236,14 +236,6 @@ Replace `USERNAME` with your GitHub username.
 
 No. GitHub does not publish exact eligibility criteria for every achievement. Some requirements in this guide are based on community observations.
 
-## Sources
-
-- [GitHub Documentation](https://docs.github.com/)
-- [GitHub Profile Reference](https://docs.github.com/en/account-and-profile/reference/profile-reference)
-- [GitHub Pull Requests](https://docs.github.com/en/pull-requests)
-- [GitHub Discussions](https://docs.github.com/en/discussions)
-- [GitHub Sponsors](https://github.com/sponsors)
-
 ---
 
 *This is an unofficial community-maintained guide. Contributions and corrections are welcome.*
